@@ -1,0 +1,6 @@
+{
+  "name": "NEON RUSH",
+  "description": "NEON RUSH — Run Beyond Limits. A fast-paced 3D cyberpunk endless runner browser game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
